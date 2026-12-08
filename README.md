@@ -1,2 +1,2 @@
-# c_-programming_lab
+# c_programming_lab
 c programming lab experiments
